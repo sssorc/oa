@@ -46,7 +46,15 @@ const dates = [
         pot: '$1M',
         winner: 'Quentin Grimes / Brice Sensabaugh',
         pra: 56,
-        payout: '$11.6K each',
+        payout: '$11.6K',
+    },
+    {
+        date: '11/24',
+        eligibleGames: '3 games',
+        pot: '$1M',
+        winner: '-',
+        pra: '-',
+        payout: '-',
     },
 ];
 </script>
