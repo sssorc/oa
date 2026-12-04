@@ -52,9 +52,17 @@ const dates = [
         date: '11/24',
         eligibleGames: '3 games',
         pot: '$1M',
-        winner: '-',
-        pra: '-',
-        payout: '-',
+        winner: 'Jayson Tatum',
+        pra: 55,
+        payout: '$126',
+    },
+    {
+        date: '12/1',
+        eligibleGames: '8 games',
+        pot: '$1M',
+        winner: 'Scottie Barnes',
+        pra: 52,
+        payout: '$155',
     },
 ];
 </script>
