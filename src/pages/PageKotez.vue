@@ -128,6 +128,26 @@ const weeks = [
         payout: '-',
         odds: '-',
     },
+    {
+        week: 13,
+        eligibleGames: 'No promo',
+        noPromo: true,
+        pot: '-',
+        winner: '-',
+        yards: '-',
+        payout: '-',
+        odds: '-',
+    },
+    {
+        week: 14,
+        eligibleGames: 'No promo',
+        noPromo: true,
+        pot: '-',
+        winner: '-',
+        yards: '-',
+        payout: '-',
+        odds: '-',
+    },
 ];
 </script>
 

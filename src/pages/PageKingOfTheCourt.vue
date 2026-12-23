@@ -64,6 +64,22 @@ const dates = [
         pra: 52,
         payout: '$155',
     },
+    {
+        date: '12/15',
+        eligibleGames: '2 games',
+        pot: '$1M',
+        winner: 'Victor Wembanyama',
+        pra: 52,
+        payout: '$37',
+    },
+    {
+        date: '12/22',
+        eligibleGames: '3 games',
+        pot: '$1M',
+        winner: 'Immanuel Quickley',
+        pra: 49,
+        payout: '$657',
+    },
 ];
 </script>
 
