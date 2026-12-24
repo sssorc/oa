@@ -15,7 +15,14 @@ const name = state?.name ?? '';
 const active = state?.active ?? [];
 const inactive = state?.inactive ?? [];
 const updated = state ? monthYear(state.updatedAt) : '';
-const count = active.length;
+// Daily fantasy apps are tagged in the data so they aren't listed or counted as sportsbooks
+const sportsbooks = active.filter((book) => book.type !== 'fantasy');
+const fantasyApps = active.filter((book) => book.type === 'fantasy');
+const count = sportsbooks.length;
+const countLabel = `${count} legal online ${count === 1 ? 'sportsbook' : 'sportsbooks'}`;
+
+// Legal states list sportsbooks only; other states list every operator together
+const listed = state?.legal ? sportsbooks : active;
 
 function formatUpdatedAt(date) {
     // Fixed locale and time zone so the prerendered date matches hydration in every browser
@@ -39,8 +46,8 @@ onMounted(() => {
 
 const title = state?.legal ? `Legal ${name} Sportsbooks (${updated})` : `Is Sports Betting Legal in ${name}?`;
 const description = state?.legal
-    ? `${name} has ${count} legal online sportsbooks and betting apps, including ${listNames(active.slice(0, 3).map((book) => book.name))}. See the full list and which books have left. Updated ${updated}.`
-    : `Online sports betting is not legal in ${name} as of ${updated}.${count ? ` See the other betting and fantasy operators listed for the state.` : ''}`;
+    ? `${name} has ${countLabel}${count > 3 ? ', including' : ':'} ${listNames(sportsbooks.slice(0, 3).map((book) => book.name))}. See the full list and which books have left. Updated ${updated}.`
+    : `Online sports betting is not legal in ${name} as of ${updated}.${active.length ? ` See the other betting and fantasy operators listed for the state.` : ''}`;
 
 usePageTitle(title, description, {
     breadcrumbs: [
@@ -53,12 +60,12 @@ usePageTitle(title, description, {
         description,
         url: absoluteUrl(route.path),
         dateModified: state?.updatedAt,
-        ...(count && {
+        ...(listed.length && {
             mainEntity: {
                 '@type': 'ItemList',
                 name: state?.legal ? `Legal online sportsbooks in ${name}` : `Other betting and fantasy operators in ${name}`,
-                numberOfItems: count,
-                itemListElement: active.map((book, index) => ({
+                numberOfItems: listed.length,
+                itemListElement: listed.map((book, index) => ({
                     '@type': 'ListItem',
                     position: index + 1,
                     name: book.name,
@@ -76,11 +83,18 @@ usePageTitle(title, description, {
                 <KnowledgeHeader>Legal Sportsbooks in {{ name }}</KnowledgeHeader>
                 <section class="mb-12">
                     <p>
-                        Online sports betting is legal in {{ name }}. These {{ count }} sportsbooks and daily fantasy apps are currently active.
+                        Online sports betting is legal in {{ name }}. There {{ count === 1 ? 'is' : 'are' }} {{ countLabel }} currently active.
                         <span class="text-sm italic">(Updated {{ formatUpdatedAt(state.updatedAt) }})</span>
                     </p>
                     <ul>
-                        <li v-for="book in active" :key="book.name">{{ book.name }}</li>
+                        <li v-for="book in sportsbooks" :key="book.name">{{ book.name }}</li>
+                    </ul>
+                </section>
+                <section v-if="fantasyApps.length > 0" class="mb-12">
+                    <h2>Daily Fantasy Apps in {{ name }}</h2>
+                    <p>These apps offer daily fantasy sports and are not counted as sportsbooks.</p>
+                    <ul>
+                        <li v-for="app in fantasyApps" :key="app.name">{{ app.name }}</li>
                     </ul>
                 </section>
             </template>

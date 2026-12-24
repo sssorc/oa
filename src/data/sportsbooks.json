@@ -1,19 +1,19 @@
 {
     "alabama": {
         "legal": false,
-        "updatedAt": "2025-12-01",
-        "active": [],
+        "updatedAt": "2026-12-22",
+        "active": [{ "name": "PrizePicks", "type": "fantasy" }],
         "inactive": []
     },
     "alaska": {
         "legal": false,
         "updatedAt": "2026-04-30",
-        "active": [{ "name": "Underdog" }, { "name": "PrizePicks" }],
+        "active": [{ "name": "Underdog", "type": "fantasy" }, { "name": "PrizePicks", "type": "fantasy" }],
         "inactive": []
     },
     "arizona": {
         "legal": true,
-        "updatedAt": "2026-09-18",
+        "updatedAt": "2026-12-22",
         "active": [
             { "name": "BetMGM" },
             { "name": "Caesars" },
@@ -26,8 +26,7 @@
             { "name": "Fanatics" },
             { "name": "Bally Bet" },
             { "name": "theScore Bet" },
-            { "name": "PrizePicks" },
-            { "name": "Golden Nugget" },
+            { "name": "PrizePicks", "type": "fantasy" },
             { "name": "BetCris" }
         ],
         "inactive": [
@@ -75,30 +74,40 @@
                 "name": "Sporttrade",
                 "status": "Closed",
                 "date": "2026-05-25"
+            },
+            {
+                "name": "Golden Nugget",
+                "status": "Closed",
+                "date": ""
             }
         ]
     },
     "arkansas": {
         "legal": true,
-        "updatedAt": "2026-04-30",
-        "active": [{ "name": "BetSaracen" }, { "name": "PrizePicks" }, { "name": "FanDuel" }, { "name": "DraftKings" }],
+        "updatedAt": "2026-12-22",
+        "active": [{ "name": "PrizePicks", "type": "fantasy" }, { "name": "FanDuel" }, { "name": "DraftKings" }, { "name": "Fanatics" }],
         "inactive": [
             {
                 "name": "Betly",
                 "status": "Closed",
                 "date": "2026-03-20"
+            },
+            {
+                "name": "BetSaracen",
+                "status": "Closed",
+                "date": "2026-12-09"
             }
         ]
     },
     "california": {
         "legal": false,
-        "updatedAt": "2025-12-01",
-        "active": [],
+        "updatedAt": "2026-12-22",
+        "active": [{ "name": "PrizePicks", "type": "fantasy" }],
         "inactive": []
     },
     "colorado": {
         "legal": true,
-        "updatedAt": "2026-09-18",
+        "updatedAt": "2026-12-22",
         "active": [
             { "name": "Bally Bet" },
             { "name": "BetMonarch" },
@@ -111,7 +120,8 @@
             { "name": "theScore Bet" },
             { "name": "FanDuel" },
             { "name": "Fanatics" },
-            { "name": "Hard Rock Bet" }
+            { "name": "Hard Rock Bet" },
+            { "name": "PrizePicks", "type": "fantasy" }
         ],
         "inactive": [
             {
@@ -181,19 +191,19 @@
     "delaware": {
         "legal": true,
         "updatedAt": "2026-05-22",
-        "active": [{ "name": "BetRivers" }, { "name": "PrizePicks" }],
+        "active": [{ "name": "BetRivers" }, { "name": "PrizePicks", "type": "fantasy" }],
         "inactive": []
     },
     "florida": {
         "legal": true,
-        "updatedAt": "2025-12-01",
-        "active": [{ "name": "Hard Rock Bet" }],
+        "updatedAt": "2026-12-22",
+        "active": [{ "name": "Hard Rock Bet" }, { "name": "PrizePicks", "type": "fantasy" }],
         "inactive": []
     },
     "georgia": {
         "legal": false,
         "updatedAt": "2025-12-01",
-        "active": [{ "name": "PrizePicks" }, { "name": "Underdog" }],
+        "active": [{ "name": "PrizePicks", "type": "fantasy" }, { "name": "Underdog", "type": "fantasy" }],
         "inactive": []
     },
     "hawaii": {
@@ -210,7 +220,7 @@
     },
     "illinois": {
         "legal": true,
-        "updatedAt": "2026-05-22",
+        "updatedAt": "2026-12-22",
         "active": [
             { "name": "BetMGM" },
             { "name": "Caesars" },
@@ -221,7 +231,8 @@
             { "name": "Circa Sports" },
             { "name": "Bet365" },
             { "name": "Fanatics" },
-            { "name": "Hard Rock Bet" }
+            { "name": "Hard Rock Bet" },
+            { "name": "PrizePicks", "type": "fantasy" }
         ],
         "inactive": [
             {
@@ -251,13 +262,13 @@
             { "name": "FanDuel" },
             { "name": "BetRivers" },
             { "name": "theScore Bet" },
-            { "name": "PrizePicks" },
+            { "name": "PrizePicks", "type": "fantasy" },
             { "name": "Bet365" },
             { "name": "Fanatics" },
             { "name": "Hard Rock Bet" },
             { "name": "Bally Bet" },
             { "name": "SBK Sportsbook" },
-            { "name": "Underdog" }
+            { "name": "Underdog", "type": "fantasy" }
         ],
         "inactive": [
             {
@@ -362,8 +373,8 @@
     },
     "kansas": {
         "legal": true,
-        "updatedAt": "2026-10-02",
-        "active": [{ "name": "BetMGM" }, { "name": "Caesars" }, { "name": "DraftKings" }, { "name": "FanDuel" }, { "name": "theScore Bet" }, { "name": "Fanatics" }, { "name": "Bet365" }],
+        "updatedAt": "2026-12-22",
+        "active": [{ "name": "BetMGM" }, { "name": "Caesars" }, { "name": "DraftKings" }, { "name": "FanDuel" }, { "name": "theScore Bet" }, { "name": "Fanatics" }, { "name": "Bet365" }, { "name": "PrizePicks", "type": "fantasy" }],
         "inactive": [
             {
                 "name": "ESPNBet",
@@ -384,7 +395,7 @@
     },
     "kentucky": {
         "legal": true,
-        "updatedAt": "2026-05-22",
+        "updatedAt": "2026-12-22",
         "active": [
             { "name": "BetMGM" },
             { "name": "Caesars" },
@@ -394,7 +405,8 @@
             { "name": "Circa Sports" },
             { "name": "Bet365" },
             { "name": "Fanatics" },
-            { "name": "Prime Sports" }
+            { "name": "Prime Sports" },
+            { "name": "PrizePicks", "type": "fantasy" }
         ],
         "inactive": [
             {
@@ -462,8 +474,8 @@
     },
     "maine": {
         "legal": true,
-        "updatedAt": "2025-12-01",
-        "active": [{ "name": "DraftKings" }, { "name": "Caesars" }],
+        "updatedAt": "2026-12-22",
+        "active": [{ "name": "DraftKings" }, { "name": "Caesars" }, { "name": "PrizePicks", "type": "fantasy" }],
         "inactive": []
     },
     "maryland": {
@@ -527,8 +539,8 @@
     },
     "massachusetts": {
         "legal": true,
-        "updatedAt": "2026-10-02",
-        "active": [{ "name": "DraftKings" }, { "name": "FanDuel" }, { "name": "BetMGM" }, { "name": "Caesars" }, { "name": "Fanatics" }, { "name": "theScore Bet" }, { "name": "Bally Bet" }],
+        "updatedAt": "2026-12-22",
+        "active": [{ "name": "DraftKings" }, { "name": "FanDuel" }, { "name": "BetMGM" }, { "name": "Caesars" }, { "name": "Fanatics" }, { "name": "theScore Bet" }, { "name": "Bally Bet" }, { "name": "PrizePicks", "type": "fantasy" }],
         "inactive": [
             {
                 "name": "ESPNBet",
@@ -601,19 +613,25 @@
     "minnesota": {
         "legal": false,
         "updatedAt": "2025-12-01",
-        "active": [{ "name": "PrizePicks" }, { "name": "Underdog" }],
+        "active": [{ "name": "PrizePicks", "type": "fantasy" }, { "name": "Underdog", "type": "fantasy" }],
         "inactive": []
     },
     "mississippi": {
         "legal": false,
-        "updatedAt": "2025-12-01",
-        "active": [{ "name": "BetMGM" }, { "name": "Caesars" }, { "name": "TwinSpires" }],
-        "inactive": []
+        "updatedAt": "2026-12-22",
+        "active": [{ "name": "BetMGM" }, { "name": "Caesars" }],
+        "inactive": [
+            {
+                "name": "TwinSpires",
+                "status": "Closed online operations",
+                "date": ""
+            }
+        ]
     },
     "missouri": {
         "legal": true,
-        "updatedAt": "2026-05-22",
-        "active": [{ "name": "BetMGM" }, { "name": "Caesars" }, { "name": "DraftKings" }, { "name": "FanDuel" }, { "name": "Fanatics" }, { "name": "bet365" }, { "name": "theScore Bet" }, { "name": "Circa Sports" }],
+        "updatedAt": "2026-12-22",
+        "active": [{ "name": "BetMGM" }, { "name": "Caesars" }, { "name": "DraftKings" }, { "name": "FanDuel" }, { "name": "Fanatics" }, { "name": "bet365" }, { "name": "theScore Bet" }, { "name": "Circa Sports" }, { "name": "PrizePicks", "type": "fantasy" }],
         "inactive": []
     },
     "montana": {
@@ -625,13 +643,13 @@
     "nebraska": {
         "legal": false,
         "updatedAt": "2025-12-01",
-        "active": [{ "name": "PrizePicks" }, { "name": "Underdog" }],
+        "active": [{ "name": "PrizePicks", "type": "fantasy" }, { "name": "Underdog", "type": "fantasy" }],
         "inactive": []
     },
     "nevada": {
         "legal": true,
-        "updatedAt": "2025-12-01",
-        "active": [{ "name": "BetMGM" }, { "name": "Caesars" }, { "name": "Circa Sports" }, { "name": "STN Sports" }, { "name": "William Hill" }],
+        "updatedAt": "2026-12-22",
+        "active": [{ "name": "BetMGM" }, { "name": "Caesars" }, { "name": "Circa Sports" }, { "name": "STN Sports" }, { "name": "William Hill" }, { "name": "Boyd Sports" }, { "name": "South Point" }],
         "inactive": [
             {
                 "name": "Betfred",
@@ -642,8 +660,8 @@
     },
     "new_hampshire": {
         "legal": true,
-        "updatedAt": "2025-12-01",
-        "active": [{ "name": "DraftKings" }],
+        "updatedAt": "2026-12-22",
+        "active": [{ "name": "DraftKings" }, { "name": "PrizePicks", "type": "fantasy" }],
         "inactive": []
     },
     "new_jersey": {
@@ -711,12 +729,12 @@
     "new_mexico": {
         "legal": false,
         "updatedAt": "2025-12-01",
-        "active": [{ "name": "PrizePicks" }, { "name": "Underdog" }],
+        "active": [{ "name": "PrizePicks", "type": "fantasy" }, { "name": "Underdog", "type": "fantasy" }],
         "inactive": []
     },
     "new_york": {
         "legal": true,
-        "updatedAt": "2025-12-01",
+        "updatedAt": "2026-12-22",
         "active": [
             { "name": "FanDuel" },
             { "name": "DraftKings" },
@@ -725,7 +743,8 @@
             { "name": "BetRivers" },
             { "name": "Bally Bet" },
             { "name": "Fanatics" },
-            { "name": "theScore Bet" }
+            { "name": "theScore Bet" },
+            { "name": "PrizePicks", "type": "fantasy" }
         ],
         "inactive": [
             {
@@ -741,11 +760,6 @@
             {
                 "name": "WynnBET",
                 "status": "Closed",
-                "date": ""
-            },
-            {
-                "name": "PrizePicks",
-                "status": "Banned",
                 "date": ""
             },
             {
@@ -766,7 +780,7 @@
             { "name": "theScore Bet" },
             { "name": "Fanatics" },
             { "name": "FanDuel" },
-            { "name": "PrizePicks" }
+            { "name": "PrizePicks", "type": "fantasy" }
         ],
         "inactive": [
             {
@@ -784,12 +798,12 @@
     "north_dakota": {
         "legal": false,
         "updatedAt": "2025-12-01",
-        "active": [{ "name": "PrizePicks" }, { "name": "Underdog" }],
+        "active": [{ "name": "PrizePicks", "type": "fantasy" }, { "name": "Underdog", "type": "fantasy" }],
         "inactive": []
     },
     "ohio": {
         "legal": true,
-        "updatedAt": "2026-10-02",
+        "updatedAt": "2026-12-22",
         "active": [
             { "name": "BetMGM" },
             { "name": "Caesars" },
@@ -802,8 +816,8 @@
             { "name": "Fanatics" },
             { "name": "Hard Rock Bet" },
             { "name": "betJACK" },
-            { "name": "MVG Bet" },
-            { "name": "Prime Sports" }
+            { "name": "Prime Sports" },
+            { "name": "Ember Sportsbook" }
         ],
         "inactive": [
             {
@@ -840,19 +854,24 @@
                 "name": "Betr",
                 "status": "Closed",
                 "date": ""
+            },
+            {
+                "name": "MVG Bet",
+                "status": "Became Ember Sportsbook",
+                "date": "2026-07-01"
             }
         ]
     },
     "oklahoma": {
         "legal": false,
         "updatedAt": "2025-12-01",
-        "active": [{ "name": "PrizePicks" }, { "name": "Underdog" }],
+        "active": [{ "name": "PrizePicks", "type": "fantasy" }, { "name": "Underdog", "type": "fantasy" }],
         "inactive": []
     },
     "oregon": {
         "legal": true,
-        "updatedAt": "2025-12-01",
-        "active": [{ "name": "DraftKings" }, { "name": "Underdog" }],
+        "updatedAt": "2026-12-22",
+        "active": [{ "name": "DraftKings" }, { "name": "Underdog", "type": "fantasy" }, { "name": "PrizePicks", "type": "fantasy" }],
         "inactive": []
     },
     "pennsylvania": {
@@ -921,25 +940,25 @@
     },
     "rhode_island": {
         "legal": true,
-        "updatedAt": "2025-12-01",
-        "active": [{ "name": "Sportsbook Rhode Island" }, { "name": "PrizePicks" }],
+        "updatedAt": "2026-12-22",
+        "active": [{ "name": "Sportsbook Rhode Island" }, { "name": "PrizePicks", "type": "fantasy" }, { "name": "Bally Bet" }],
         "inactive": []
     },
     "south_carolina": {
         "legal": false,
         "updatedAt": "2025-12-01",
-        "active": [{ "name": "PrizePicks" }, { "name": "Underdog" }],
+        "active": [{ "name": "PrizePicks", "type": "fantasy" }, { "name": "Underdog", "type": "fantasy" }],
         "inactive": []
     },
     "south_dakota": {
         "legal": false,
         "updatedAt": "2025-12-01",
-        "active": [{ "name": "PrizePicks" }, { "name": "Underdog" }],
+        "active": [{ "name": "PrizePicks", "type": "fantasy" }, { "name": "Underdog", "type": "fantasy" }],
         "inactive": []
     },
     "tennessee": {
         "legal": true,
-        "updatedAt": "2026-10-02",
+        "updatedAt": "2026-12-22",
         "active": [
             { "name": "FanDuel" },
             { "name": "DraftKings" },
@@ -949,7 +968,8 @@
             { "name": "Bet365" },
             { "name": "Fanatics" },
             { "name": "Hard Rock Bet" },
-            { "name": "Bally Bet" }
+            { "name": "Bally Bet" },
+            { "name": "PrizePicks", "type": "fantasy" }
         ],
         "inactive": [
             {
@@ -997,24 +1017,24 @@
     "texas": {
         "legal": false,
         "updatedAt": "2025-12-01",
-        "active": [{ "name": "PrizePicks" }, { "name": "Underdog" }],
+        "active": [{ "name": "PrizePicks", "type": "fantasy" }, { "name": "Underdog", "type": "fantasy" }],
         "inactive": []
     },
     "utah": {
         "legal": false,
         "updatedAt": "2025-12-01",
-        "active": [{ "name": "PrizePicks" }, { "name": "Underdog" }],
+        "active": [{ "name": "PrizePicks", "type": "fantasy" }, { "name": "Underdog", "type": "fantasy" }],
         "inactive": []
     },
     "vermont": {
         "legal": true,
         "updatedAt": "2025-12-01",
-        "active": [{ "name": "FanDuel" }, { "name": "DraftKings" }, { "name": "Fanatics" }, { "name": "PrizePicks" }],
+        "active": [{ "name": "FanDuel" }, { "name": "DraftKings" }, { "name": "Fanatics" }, { "name": "PrizePicks", "type": "fantasy" }],
         "inactive": []
     },
     "virginia": {
         "legal": true,
-        "updatedAt": "2026-09-18",
+        "updatedAt": "2026-12-22",
         "active": [
             { "name": "FanDuel" },
             { "name": "Bally Bet" },
@@ -1026,9 +1046,8 @@
             { "name": "Fanatics" },
             { "name": "bet365" },
             { "name": "Hard Rock Bet" },
-            { "name": "Betr" },
-            { "name": "PrizePicks" },
-            { "name": "Sleeper Picks" }
+            { "name": "PrizePicks", "type": "fantasy" },
+            { "name": "Sleeper Picks", "type": "fantasy" }
         ],
         "inactive": [
             {
@@ -1080,6 +1099,11 @@
                 "name": "Sporttrade",
                 "status": "Closed",
                 "date": "2026-05-25"
+            },
+            {
+                "name": "Betr",
+                "status": "Closed",
+                "date": "2025-07-01"
             }
         ]
     },
@@ -1097,8 +1121,8 @@
     },
     "west_virginia": {
         "legal": true,
-        "updatedAt": "2026-09-18",
-        "active": [{ "name": "BetMGM" }, { "name": "Caesars" }, { "name": "DraftKings" }, { "name": "FanDuel" }, { "name": "BetRivers" }, { "name": "theScore Bet" }, { "name": "Fanatics" }, { "name": "Betly" }, { "name": "Bet365" }],
+        "updatedAt": "2026-12-22",
+        "active": [{ "name": "BetMGM" }, { "name": "Caesars" }, { "name": "DraftKings" }, { "name": "FanDuel" }, { "name": "BetRivers" }, { "name": "theScore Bet" }, { "name": "Fanatics" }, { "name": "Bet365" }, { "name": "Ember Sportsbook" }, { "name": "PrizePicks", "type": "fantasy" }],
         "inactive": [
             {
                 "name": "ESPNBet",
@@ -1119,25 +1143,30 @@
                 "name": "PointsBet",
                 "status": "Acquired by Fanatics",
                 "date": "2023-08-31"
+            },
+            {
+                "name": "Betly",
+                "status": "Became Ember Sportsbook",
+                "date": "2026-07-01"
             }
         ]
     },
     "wisconsin": {
         "legal": true,
         "updatedAt": "2025-12-01",
-        "active": [{ "name": "Oneida Casino Sportsbook" }, { "name": "PrizePicks" }, { "name": "Underdog" }],
+        "active": [{ "name": "Oneida Casino Sportsbook" }, { "name": "PrizePicks", "type": "fantasy" }, { "name": "Underdog", "type": "fantasy" }],
         "inactive": []
     },
     "wyoming": {
         "legal": true,
-        "updatedAt": "2025-12-01",
-        "active": [{ "name": "BetMGM" }, { "name": "Caesars" }, { "name": "DraftKings" }, { "name": "FanDuel" }, { "name": "Fanatics" }],
+        "updatedAt": "2026-12-22",
+        "active": [{ "name": "BetMGM" }, { "name": "Caesars" }, { "name": "DraftKings" }, { "name": "FanDuel" }, { "name": "Fanatics" }, { "name": "PrizePicks", "type": "fantasy" }],
         "inactive": []
     },
     "district_of_columbia": {
         "legal": true,
-        "updatedAt": "2026-10-02",
-        "active": [{ "name": "FanDuel" }, { "name": "DraftKings" }, { "name": "BetMGM" }, { "name": "Caesars" }, { "name": "Fanatics" }, { "name": "Bet365" }],
+        "updatedAt": "2026-12-22",
+        "active": [{ "name": "FanDuel" }, { "name": "DraftKings" }, { "name": "BetMGM" }, { "name": "Caesars" }, { "name": "Fanatics" }, { "name": "Bet365" }, { "name": "PrizePicks", "type": "fantasy" }],
         "inactive": [
             {
                 "name": "ESPNBet",
