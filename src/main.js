@@ -3,8 +3,7 @@ import App from './App.vue';
 import { START_LOCATION } from 'vue-router';
 import { routes } from './router';
 import { scrollBehavior } from './router/scrollBehavior';
-import { trackPageView } from '@/utils/analytics';
-import { configure } from 'vue-gtag';
+import { initAnalytics, trackPageView } from '@/utils/analytics';
 // Self-hosted fonts
 import './assets/css/fonts.css';
 import '@fontsource/jetbrains-mono/latin-400.css';
@@ -16,9 +15,7 @@ const setup = ({ router, isClient }) => {
 
     // Initialize Google Analytics only in production
     if (import.meta.env.PROD) {
-        configure({
-            tagId: 'G-LPV4BWE4E7',
-        });
+        initAnalytics();
     }
 
     // Track page views on route changes

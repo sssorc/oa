@@ -1,4 +1,26 @@
-import { event, pageview } from 'vue-gtag';
+import { configure, event, pageview } from 'vue-gtag';
+
+const tagId = 'G-LPV4BWE4E7';
+
+const loadGtag = () => {
+    const script = document.createElement('script');
+    script.async = true;
+    script.src = `https://www.googletagmanager.com/gtag/js?id=${tagId}`;
+    document.head.appendChild(script);
+};
+
+// Events queue in dataLayer straight away; the script that sends them waits until the page has loaded and gone idle
+export const initAnalytics = () => {
+    configure({ tagId, resource: { inject: false } });
+
+    const whenIdle = () => ('requestIdleCallback' in window ? requestIdleCallback(loadGtag, { timeout: 2000 }) : setTimeout(loadGtag, 200));
+
+    if (document.readyState === 'complete') {
+        whenIdle();
+    } else {
+        window.addEventListener('load', whenIdle, { once: true });
+    }
+};
 
 export const trackCalculatorSubmit = (calculatorType) => {
     event('submit_calculator', {
