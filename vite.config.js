@@ -48,6 +48,14 @@ function preloadFonts() {
     };
 }
 
+// Put the stylesheet (about 8 kB gzipped) in each page so first paint doesn't wait on a second request
+function inlineStylesheet(html) {
+    return html.replace(/<link rel="stylesheet"[^>]*href="(\/assets\/app-[^"]+\.css)"[^>]*>/, (_, href) => {
+        const css = readFileSync(new URL(`./dist${href}`, import.meta.url), 'utf-8');
+        return `<style>${css}</style>`;
+    });
+}
+
 // https://vitejs.dev/config/
 export default defineConfig({
     plugins: [vue(), tailwindcss(), preloadFonts()],
@@ -75,6 +83,7 @@ export default defineConfig({
             renderedPaths = [...staticPaths, ...statePaths, '/404'];
             return renderedPaths;
         },
+        onPageRendered: (route, html) => inlineStylesheet(html),
         onFinished: writeSitemap,
     },
 });
