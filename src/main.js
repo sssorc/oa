@@ -2,6 +2,7 @@ import { ViteSSG } from 'vite-ssg';
 import App from './App.vue';
 import { START_LOCATION } from 'vue-router';
 import { routes } from './router';
+import { prefetchOnIntent } from './router/prefetch';
 import { scrollBehavior } from './router/scrollBehavior';
 import { initAnalytics, trackPageView } from '@/utils/analytics';
 // Self-hosted fonts
@@ -23,6 +24,8 @@ const setup = ({ router, isClient }) => {
         // Wait for the new page's title, which is applied after the route renders
         setTimeout(() => trackPageView(to.fullPath), 100);
     });
+
+    prefetchOnIntent(router);
 
     // A tab left open across a deploy points at page chunks that no longer exist, so load the page from the server
     router.onError((error, to, from) => {
