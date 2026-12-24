@@ -1,5 +1,5 @@
 <script setup>
-import { ref, computed, onMounted, watch } from 'vue';
+import { ref, computed, onMounted, onBeforeUnmount, watch } from 'vue';
 import { devig } from '@/api/cno';
 import InputField from '@/components/ui/InputField.vue';
 import RadioField from '@/components/ui/RadioField.vue';
@@ -354,6 +354,16 @@ const restoreBookmark = (bookmark) => {
     results.value = { ...bookmark };
 };
 
+const closeImportOnEscape = (event) => {
+    if (showImport.value && event.key === 'Escape') {
+        showImport.value = false;
+    }
+};
+
+onBeforeUnmount(() => {
+    document.removeEventListener('keydown', closeImportOnEscape);
+});
+
 // Mounted logic
 onMounted(() => {
     // Load saved values from cookies
@@ -373,11 +383,7 @@ onMounted(() => {
         oddsFormat.value = savedOddsFormat;
     }
 
-    document.addEventListener('keydown', (event) => {
-        if (showImport.value && event.key === 'Escape') {
-            showImport.value = false;
-        }
-    });
+    document.addEventListener('keydown', closeImportOnEscape);
 
     // Get the full hash portion including query params
     const hashAndParams = window.location.search;
