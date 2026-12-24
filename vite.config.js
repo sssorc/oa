@@ -52,6 +52,8 @@ function preloadFonts() {
 export default defineConfig({
     plugins: [vue(), tailwindcss(), preloadFonts()],
     define: {
+        // Every component uses the Composition API
+        __VUE_OPTIONS_API__: 'false',
         __VUE_PROD_HYDRATION_MISMATCH_DETAILS__: 'false',
     },
     base: '/',
