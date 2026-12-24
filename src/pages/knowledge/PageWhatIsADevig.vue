@@ -40,7 +40,7 @@ usePageTitle('What Is a Devig? Finding Fair Odds in Sports Betting', description
         </p>
         <h2>A practical example of a simple devig</h2>
         <p>Suppose you want to know if this WNBA boost is a good bet:</p>
-        <img src="@/assets/images/devig-1.webp" alt="Screenshot of a Bet365 WNBA moneyline parlay boost" width="560" height="424" />
+        <img src="@/assets/images/devig-1.webp" alt="Screenshot of a Bet365 WNBA moneyline parlay boost" width="560" height="424" loading="lazy" />
         <p>If we consider Pinnacle sharp for WNBA money lines, we would use its odds for each of the three moneyline bets as our leg input.</p>
         <img src="@/assets/images/devig-2.webp" alt="Screenshot of WNBA lines on Pinnacle" width="1280" height="484" loading="lazy" />
         <p>
