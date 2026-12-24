@@ -62,7 +62,8 @@ export default defineConfig({
     },
     ssgOptions: {
         script: 'async',
-        formatting: 'minify',
+        // HTML minifying trims whitespace that Vue expects to find, which breaks hydration
+        formatting: 'none',
         // Emit /hedge-calculator.html rather than /hedge-calculator/index.html so
         // Cloudflare Pages serves clean URLs without a trailing-slash redirect.
         dirStyle: 'flat',

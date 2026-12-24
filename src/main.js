@@ -11,7 +11,7 @@ import '@fontsource/jetbrains-mono/latin-400.css';
 import '@fontsource/jetbrains-mono/latin-700.css';
 import './assets/css/main.css';
 
-export const createApp = ViteSSG(App, { routes }, ({ router, isClient }) => {
+const setup = ({ router, isClient }) => {
     if (!isClient) return;
 
     // Initialize Google Analytics only in production
@@ -25,4 +25,7 @@ export const createApp = ViteSSG(App, { routes }, ({ router, isClient }) => {
     router.afterEach((to) => {
         trackPageView(to.fullPath);
     });
-});
+};
+
+// Without `hydration`, vite-ssg discards the prerendered HTML and renders the whole page again in the browser
+export const createApp = ViteSSG(App, { routes }, setup, { hydration: true });
