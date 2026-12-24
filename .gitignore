@@ -30,3 +30,7 @@ coverage
 
 # Cloudflare
 .wrangler
+
+# Agent skills stay local
+.agents/skills/
+.claude/skills/
