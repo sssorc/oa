@@ -1,24 +1,19 @@
-import axios from 'axios';
-
-axios.defaults.headers.post['Content-Type'] = 'application/x-www-form-urlencoded';
-
-const BASE_URL = '//api.crazyninjaodds.com/api/devigger/v1/sportsbook_devigger.aspx';
+const BASE_URL = 'https://api.crazyninjaodds.com/api/devigger/v1/sportsbook_devigger.aspx';
+const FALLBACK_ERROR = 'Error devigging. Re-check inputs.';
 
 export const devig = async (params) => {
-	const url = `${BASE_URL}?api=open&Args=ev_p,fb_p,fo_o,kelly,dm&${params}`;
+    let data;
 
-	try {
-		const response = await axios.get(url);
+    try {
+        const response = await fetch(`${BASE_URL}?api=open&Args=ev_p,fb_p,fo_o,kelly,dm&${params}`);
+        if (!response.ok) throw new Error(`Request failed with status code ${response.status}`);
+        data = await response.json();
+    } catch {
+        throw new Error(FALLBACK_ERROR);
+    }
 
-		if ('message' in response.data) {
-			throw new Error(response.data.message);
-		}
+    // The API reports bad inputs as a 200 with a message
+    if ('message' in data) throw new Error(data.message);
 
-		return response.data;
-	} catch (error) {
-		if ('message' in error) {
-			throw new Error(error.message);
-		}
-		throw new Error('Error devigging. Re-check inputs.');
-	}
+    return data;
 };
