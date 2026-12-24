@@ -3,10 +3,8 @@ import App from './App.vue';
 import { routes } from './router';
 import { trackPageView } from '@/utils/analytics';
 import { configure } from 'vue-gtag';
-// Self-hosted fonts. The variable fonts list every subset by unicode-range, so browsers only download Latin
-import '@fontsource-variable/google-sans-flex/wght.css';
-import '@fontsource-variable/google-sans-code/wght.css';
-import '@fontsource-variable/google-sans-code/wght-italic.css';
+// Self-hosted fonts
+import './assets/css/fonts.css';
 import '@fontsource/jetbrains-mono/latin-400.css';
 import '@fontsource/jetbrains-mono/latin-700.css';
 import './assets/css/main.css';
