@@ -1,15 +1,11 @@
 <script setup>
 import BackButton from '@/components/ui/BackButton.vue';
-import { onMounted } from 'vue';
 
 const props = defineProps({
     backButton: {
         type: Boolean,
         default: true,
     },
-});
-onMounted(() => {
-    window.scrollTo(0, 0);
 });
 </script>
 <template>
